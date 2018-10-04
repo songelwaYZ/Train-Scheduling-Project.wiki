@@ -5,6 +5,6 @@ jghjhghjkjh
 jgnjhjhtgjyh
 jfgjyjh
 * ### [Problem Statement](Problem-Statement)
-* ### [Requirements Documentations](Requirements-Documentation)
+* ### [Requirements Documentations](Requirements-Documents)
 * ### [Use Cases](Use-Cases)
 * ### [Prototype](Prototype)
