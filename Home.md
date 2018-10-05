@@ -1,6 +1,5 @@
 # Welcome to the Train-Scheduling-Project
 _By: Teboho Matjele(3879462) and Yamkela Zizo Songelwa(3338446)_
-zizo__s
 
 _Economic and Management Science Faculty_
 
