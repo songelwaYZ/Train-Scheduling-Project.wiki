@@ -5,7 +5,7 @@ _Economic and Management Science Faculty_
 
 _Department of Information Systems_
 
-_University of the Western Cape_
+_[University of the Western Cape](https://www.uwc.ac.za/Pages/default.aspx)_
 
 ***
 
