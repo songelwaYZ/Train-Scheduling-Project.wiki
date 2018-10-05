@@ -1,0 +1,3 @@
+
+### Problem Solution
+The solution to the problem is to develop a system that will help the company as well as the user(passengers) to keep track of the railway schedule and the latest developments that transpire in the railway lines. The system will be efficient in such a way that it will automatically give updates in real-time, it will as be safe of passengers as it will allow the sign up to an application that will give them an option to make train tickets using their phones and there won't be a need for them to carry cash. 
