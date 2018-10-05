@@ -1,5 +1,17 @@
 ## CityRailWays - Requirements
 
+**System Requirements**
+* The system must display a google map.
+* The system must display the train routes on the map.
+* Display the train's current location on the map.
+* Display how far the train is from the station.
+* The system should specify which train to the user must take and the at which platform.
+* The system must print a ticket for the commuter after purchasing the points.
+* The ticket must have a QR code for the commuter to scan before boarding the train
+* The system must save the commuter's card details in the database.
+* The system should be able to save the amount of points avaiable in the user's account
+* The system should keep track of the traffic on the train routes
+
 **Application requirements**
 * The app must display a google map.
 * The app must display the train routes on the map.
