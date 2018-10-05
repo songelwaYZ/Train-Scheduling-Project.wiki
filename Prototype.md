@@ -1,6 +1,3 @@
-## Mobile App
-![Mobile App](https://github.com/songelwaYZ/Train-Scheduling-Project/blob/master/Images/App.png)
-
 ## CityRailWays System
 ![CityRailWays System](https://github.com/songelwaYZ/Train-Scheduling-Project/blob/master/Images/System.png)
 
@@ -9,3 +6,6 @@
 
 ## Ticket
 ![Ticket](https://github.com/songelwaYZ/Train-Scheduling-Project/blob/master/Images/Ticket.png)
+
+## Mobile App
+![Mobile App](https://github.com/songelwaYZ/Train-Scheduling-Project/blob/master/Images/App.png)
