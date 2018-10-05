@@ -1,4 +1,14 @@
 # Welcome to the Train-Scheduling-Project
+_By: Teboho Matjele(3879462) and Yamkela Zizo Songelwa(3338446)_
+
+_Economic and Management Science Faculty_
+
+_Department of Information Systems_
+
+_University of the Western Cape_
+
+***
+
 ## Introduction
 
 
