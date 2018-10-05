@@ -9,3 +9,4 @@ Through computer science technology advancement, advanced railway system can be 
 * ### [Requirements Documentations](Requirements-Documents)
 * ### [Use Cases](Use-Cases)
 * ### [Prototype](Prototype)
+* ### [Project Planner](https://github.com/songelwaYZ/Train-Scheduling-Project/blob/master/project%20plan/CityRailWays.html)
